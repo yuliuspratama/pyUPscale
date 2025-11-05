@@ -1,0 +1,16 @@
+Pillow>=10.0.0
+
+# Optional dependencies for additional upscaling methods
+# Install as needed based on which methods you want to use:
+
+# OpenCV methods (for INTER_LANCZOS4, INTER_AREA):
+# opencv-python>=4.5.0
+
+# AI upscaling methods (choose one):
+# onnxruntime>=1.15.0  # For CPU-based AI
+# onnxruntime-gpu>=1.15.0  # For GPU-based AI (requires CUDA)
+# torch>=2.0.0  # For ESRGAN and other PyTorch-based AI
+
+# Waifu2x (anime/art upscaling):
+# waifu2x-ncnn-py>=1.0.0  # or alternative waifu2x packages
+
